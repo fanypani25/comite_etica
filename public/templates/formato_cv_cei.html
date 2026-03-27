@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formato de CV - Comité de Ética en Investigación</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        
+        :root {
+            --primary: #62130e;
+            --border: #e2e8f0;
+            --text: #1a1a2e;
+            --muted: #64748b;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text);
+            line-height: 1.6;
+            margin: 0;
+            padding: 40px;
+            background: #f8f9fa;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 50px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            border-radius: 8px;
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        .header-info h1 {
+            margin: 0;
+            color: var(--primary);
+            font-size: 24px;
+        }
+
+        .section-title {
+            background: var(--primary);
+            color: white;
+            padding: 8px 15px;
+            font-size: 16px;
+            font-weight: 700;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .field {
+            margin-bottom: 12px;
+            display: flex;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 5px;
+        }
+
+        .label {
+            font-weight: 700;
+            width: 250px;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .value {
+            flex: 1;
+            font-size: 14px;
+        }
+
+        .academic-item, .exp-item {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid var(--border);
+            border-radius: 4px;
+        }
+
+        .item-title {
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 5px;
+        }
+
+        @media print {
+            body { background: white; padding: 0; }
+            .container { box-shadow: none; width: 100%; max-width: none; padding: 20px; }
+            .no-print { display: none; }
+        }
+
+        .btn-print {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: var(--primary);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <a href="javascript:window.print()" class="btn-print no-print">Imprimir / Guardar PDF</a>
+
+    <div class="container">
+        <div class="header">
+            <div class="header-info">
+                <h1>CURRICULUM VITAE STANDARDIZADO (CEI)</h1>
+                <p style="margin: 5px 0 0; color: var(--muted);">Basado en parámetros CONACYT - CVPy</p>
+            </div>
+            <div style="text-align: right;">
+                <p style="font-weight: 700; margin: 0;">UNCA</p>
+                <p style="font-size: 12px; margin: 0; color: var(--muted);">Comité de Ética en Investigación</p>
+            </div>
+        </div>
+
+        <div class="section-title">Datos Personales</div>
+        <div class="field"><div class="label">Nombres completos:</div><div class="value">________________________________________</div></div>
+        <div class="field"><div class="label">Apellidos completos:</div><div class="value">________________________________________</div></div>
+        <div class="field"><div class="label">Documento de Identidad:</div><div class="value">________________________________________</div></div>
+        <div class="field"><div class="label">Nacionalidad:</div><div class="value">________________________________________</div></div>
+        <div class="field"><div class="label">Fecha de Nacimiento:</div><div class="value">____ / ____ / ________</div></div>
+        <div class="field"><div class="label">Correo Electrónico:</div><div class="value">________________________________________</div></div>
+
+        <div class="section-title">Datos PRONII (Si aplica)</div>
+        <div class="field"><div class="label">Área de Actuación:</div><div class="value">________________________________________</div></div>
+        <div class="field"><div class="label">Categorización Actual:</div><div class="value">________________________________________</div></div>
+        <div class="field"><div class="label">Ingreso al PRONII:</div><div class="value">________________________________________</div></div>
+
+        <div class="section-title">Formación Académica</div>
+        <div class="academic-item">
+            <div class="item-title">Doctorado / Maestría / Especialización</div>
+            <div class="field"><div class="label">Título obtenido:</div><div class="value">________________________________________</div></div>
+            <div class="field"><div class="label">Institución:</div><div class="value">________________________________________</div></div>
+            <div class="field"><div class="label">País / Año de egreso:</div><div class="value">________________________________________</div></div>
+        </div>
+        <div class="academic-item">
+            <div class="item-title">Grado / Pregrado</div>
+            <div class="field"><div class="label">Título obtenido:</div><div class="value">________________________________________</div></div>
+            <div class="field"><div class="label">Institución:</div><div class="value">________________________________________</div></div>
+            <div class="field"><div class="label">País / Año de egreso:</div><div class="value">________________________________________</div></div>
+        </div>
+
+        <div class="section-title">Experiencia Profesional</div>
+        <div class="exp-item">
+            <div class="item-title">Cargo / Institución</div>
+            <div class="field"><div class="label">Periodo:</div><div class="value">________________________________________</div></div>
+            <div class="field"><div class="label">Carga horaria:</div><div class="value">________________________________________</div></div>
+            <div class="field"><div class="label">Principales actividades:</div><div class="value">________________________________________________________________________________________________________________________________________________</div></div>
+        </div>
+
+        <div class="section-title">Producción Científica y Tecnológica</div>
+        <p style="font-size: 13px; color: var(--muted); font-style: italic;">Listar artículos en revistas arbitradas, libros, capítulos de libro y presentaciones en eventos.</p>
+        <div style="min-height: 100px; border: 1px dashed var(--border); border-radius: 4px; padding: 10px;"></div>
+
+        <div class="section-title">Idiomas</div>
+        <table style="width: 100%; font-size: 14px; border-collapse: collapse; margin-top: 10px;">
+            <thead>
+                <tr style="border-bottom: 2px solid var(--border); text-align: left;">
+                    <th style="padding: 10px;">Idioma</th>
+                    <th>Lee</th>
+                    <th>Habla</th>
+                    <th>Escribe</th>
+                    <th>Comprende</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr style="border-bottom: 1px solid var(--border);">
+                    <td style="padding: 10px;">Español</td><td>______</td><td>______</td><td>______</td><td>______</td>
+                </tr>
+                <tr style="border-bottom: 1px solid var(--border);">
+                    <td style="padding: 10px;">Guaraní</td><td>______</td><td>______</td><td>______</td><td>______</td>
+                </tr>
+                <tr style="border-bottom: 1px solid var(--border);">
+                    <td style="padding: 10px;">Inglés</td><td>______</td><td>______</td><td>______</td><td>______</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div style="margin-top: 50px; display: flex; justify-content: center; gap: 100px;">
+            <div style="text-align: center; border-top: 10px;">
+                <p style="margin: 0;">__________________________</p>
+                <p style="font-size: 13px; font-weight: 700;">Firma del Investigador</p>
+            </div>
+            <div style="text-align: center;">
+                <p style="margin: 0;">__________________________</p>
+                <p style="font-size: 13px; font-weight: 700;">Aclaración / C.I.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

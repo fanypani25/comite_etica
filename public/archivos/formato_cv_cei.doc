@@ -1,0 +1,83 @@
+<html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+<head>
+    <meta charset="UTF-8">
+    <title>Formato de CV - CEI</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>100</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+        body { font-family: 'Arial', sans-serif; font-size: 11pt; }
+        .header { border-bottom: 2px solid #62130e; padding-bottom: 10px; margin-bottom: 20px; }
+        .section-title { background-color: #62130e; color: white; padding: 5px 10px; font-weight: bold; margin-top: 20px; text-transform: uppercase; }
+        .field { margin-bottom: 10px; }
+        .label { font-weight: bold; color: #555; }
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        table, th, td { border: 1px solid #ddd; }
+        th, td { padding: 8px; text-align: left; }
+        .signature-box { margin-top: 50px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1 style="color:#62130e; font-size: 18pt;">CURRICULUM VITAE STANDARDIZADO (CEI)</h1>
+        <p>COMITÉ DE ÉTICA EN INVESTIGACIÓN - UNCA</p>
+        <p style="font-size: 9pt; color: #666;">Basado en parámetros CONACYT - CVPy</p>
+    </div>
+
+    <div class="section-title">1. Datos Personales</div>
+    <div class="field"><span class="label">Nombres completos:</span> ________________________________________</div>
+    <div class="field"><span class="label">Apellidos completos:</span> ________________________________________</div>
+    <div class="field"><span class="label">Documento de Identidad:</span> ________________________________________</div>
+    <div class="field"><span class="label">Nacionalidad:</span> ________________________________________</div>
+    <div class="field"><span class="label">Fecha de Nacimiento:</span> ____ / ____ / ________</div>
+    <div class="field"><span class="label">Correo Electrónico:</span> ________________________________________</div>
+
+    <div class="section-title">2. Datos PRONII (Si aplica)</div>
+    <div class="field"><span class="label">Área de Actuación:</span> ________________________________________</div>
+    <div class="field"><span class="label">Categorización Actual:</span> ________________________________________</div>
+    <div class="field"><span class="label">Ingreso al PRONII (Res.):</span> ________________________________________</div>
+
+    <div class="section-title">3. Formación Académica</div>
+    <p><b>Postgrado (Doctorado, Maestría, Especialización):</b></p>
+    <div>Título: ____________________ Institución: ____________________ Año: _______</div>
+    <br>
+    <p><b>Grado / Pregrado:</b></p>
+    <div>Título: ____________________ Institución: ____________________ Año: _______</div>
+
+    <div class="section-title">4. Experiencia Profesional</div>
+    <p>Institución: ________________________________________</p>
+    <p>Cargo: ________________________________________ Periodo: ___________</p>
+    <p>Principales Actividades: ____________________________________________________________________</p>
+
+    <div class="section-title">5. Producción Científica y Tecnológica (Últimos 5 años)</div>
+    <p><i>(Listar artículos en revistas, libros, capítulos y presentaciones)</i></p>
+    <div style="height: 150px;"></div>
+
+    <div class="section-title">6. Idiomas</div>
+    <table>
+        <tr><th>Idioma</th><th>Lee</th><th>Habla</th><th>Escribe</th><th>Comprende</th></tr>
+        <tr><td>Español</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Guaraní</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Inglés</td><td></td><td></td><td></td><td></td></tr>
+    </table>
+
+    <div class="signature-box">
+        <table border="0" style="border:none;">
+            <tr>
+                <td style="border:none; text-align: center; width: 50%;">
+                    <br><br>__________________________<br>Firma del Investigador
+                </td>
+                <td style="border:none; text-align: center; width: 50%;">
+                    <br><br>__________________________<br>Aclaración / C.I.
+                </td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
