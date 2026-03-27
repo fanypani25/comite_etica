@@ -17,25 +17,5 @@ yarn-error.log
 /.fleet
 /.idea
 
-# Custom project exclusions
-*.php
-!app/
-!bootstrap/
-!config/
-!database/
-!public/
-!resources/
-!routes/
-!tests/
-!artisan
-
 # Logs and temp files
 *.log
-*.txt
-!README.md
-*.tar.gz
-*.zip
-
-# Documents
-*.pdf
-*.docx

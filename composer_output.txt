@@ -1,0 +1,17 @@
+./composer.json has been updated
+Running composer update phpoffice/phpword
+Loading composer repositories with package information
+Updating dependencies
+Your requirements could not be resolved to an installable set of packages.
+
+  Problem 1
+    - laravel/framework is locked to version v11.48.0 and an update of this package was not requested.
+    - laravel/framework v11.48.0 requires league/commonmark ^2.7 -> found league/commonmark[2.7.0, 2.7.1, 2.8.0, 2.8.1] but these were not loaded, because they are affected by security advisories. To ignore the advisories, add ("PKSA-2cx9-ynrq-qdk3") to the audit "ignore" config. To turn the feature off entirely, you can set "block-insecure" to false in your "audit" config.
+  Problem 2
+    - spatie/laravel-ignition is locked to version 2.10.0 and an update of this package was not requested.
+    - laravel/framework v11.48.0 requires league/commonmark ^2.7 -> found league/commonmark[2.7.0, 2.7.1, 2.8.0, 2.8.1] but these were not loaded, because they are affected by security advisories. To ignore the advisories, add ("PKSA-2cx9-ynrq-qdk3") to the audit "ignore" config. To turn the feature off entirely, you can set "block-insecure" to false in your "audit" config.
+    - spatie/laravel-ignition 2.10.0 requires illuminate/support ^11.0|^12.0 -> satisfiable by laravel/framework[v11.48.0].
+
+You can also try re-running composer require with an explicit version constraint, e.g. "composer require phpoffice/phpword:*" to figure out if any version is installable, or "composer require phpoffice/phpword:^2.1" if you know which you need.
+
+Installation failed, reverting ./composer.json and ./composer.lock to their original content.

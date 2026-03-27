@@ -1,0 +1,38 @@
+
+   Symfony\Component\ErrorHandler\Error\FatalError 
+
+  Type of App\Filament\Resources\SubmissionResource::$navigationIcon must be BackedEnum|string|null (as in class Filament\Resources\Resource)
+
+  at app\Filament\Resources\SubmissionResource.php:36
+     32??? use Filament\Infolists\Components\Grid;
+     33??? use Filament\Infolists\Components\IconEntry;
+     34??? use Filament\Infolists\Components\Tabs;
+     35??? 
+  ???  36??? class SubmissionResource extends Resource
+     37??? {
+     38???     protected static ?int $navigationSort = 2;
+     39???     protected static ?string $navigationLabel = 'Solicitudes';
+     40???     protected static ?string $modelLabel = 'Solicitud';
+
+
+   Whoops\Exception\ErrorException 
+
+  Type of App\Filament\Resources\SubmissionResource::$navigationIcon must be BackedEnum|string|null (as in class Filament\Resources\Resource)
+
+  at app\Filament\Resources\SubmissionResource.php:36
+     32??? use Filament\Infolists\Components\Grid;
+     33??? use Filament\Infolists\Components\IconEntry;
+     34??? use Filament\Infolists\Components\Tabs;
+     35??? 
+  ???  36??? class SubmissionResource extends Resource
+     37??? {
+     38???     protected static ?int $navigationSort = 2;
+     39???     protected static ?string $navigationLabel = 'Solicitudes';
+     40???     protected static ?string $modelLabel = 'Solicitud';
+
+  1   vendor\filp\whoops\src\Whoops\Run.php:520
+      Whoops\Run::handleError("Type of App\Filament\Resources\SubmissionResource::$navigationIcon must be BackedEnum|string|null (as in class Filament\Resources\Resource)", "C:\xampp\htdocs\codigo_etica\app\Filament\Resources\SubmissionResource.php")
+
+  2   [internal]:0
+      Whoops\Run::handleShutdown()
+
